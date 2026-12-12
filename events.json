@@ -1,0 +1,382 @@
+[
+ {
+  "id": "meta-2022",
+  "ticker": "META",
+  "name": "Meta Platforms",
+  "date": "2022-02-02",
+  "clue": "A social media giant reports that its daily users fell for the first time in its history.",
+  "headline": "Facebook loses daily users for the first time ever",
+  "why": "Meta reported its first-ever drop in daily users and warned about TikTok and Apple's privacy changes. The stock fell about 26% in one day, wiping out over $200 billion.",
+  "tricky": false
+ },
+ {
+  "id": "nvda-2023",
+  "ticker": "NVDA",
+  "name": "Nvidia",
+  "date": "2023-05-24",
+  "clue": "A chipmaker says next quarter's sales will be about 50% higher than Wall Street expected, thanks to demand for AI.",
+  "headline": "Nvidia forecasts sales far above Wall Street's guess as AI demand surges",
+  "why": "ChatGPT set off a race for AI chips, and Nvidia guessed next quarter's sales would be about 50% higher than analysts expected. The stock jumped about 24% the next day.",
+  "tricky": false
+ },
+ {
+  "id": "nflx-2011",
+  "ticker": "NFLX",
+  "name": "Netflix",
+  "date": "2011-07-12",
+  "clue": "A popular subscription service raises prices by up to 60% for customers who want both of its plans.",
+  "headline": "Netflix raises prices up to 60% by splitting DVDs and streaming",
+  "why": "Customers who wanted both DVDs and streaming suddenly had to pay $15.98 instead of $9.99. Angry subscribers cancelled, and the stock began a slide that cut it by about three quarters by year's end.",
+  "tricky": false
+ },
+ {
+  "id": "gme-2021",
+  "ticker": "GME",
+  "name": "GameStop",
+  "date": "2021-01-12",
+  "clue": "Users on an online forum start urging each other to buy a struggling video game retailer that hedge funds are betting against.",
+  "headline": "Reddit traders pile into a struggling video game store",
+  "why": "Hedge funds had bet heavily against GameStop. Users on Reddit's WallStreetBets bought in together, forcing a 'short squeeze' that sent the stock up more than 15x in two weeks before it crashed back down.",
+  "tricky": false
+ },
+ {
+  "id": "aapl-2020",
+  "ticker": "AAPL",
+  "name": "Apple",
+  "date": "2020-02-21",
+  "clue": "A new virus that started in China begins spreading in Italy and South Korea. This company builds most of its products in China.",
+  "headline": "COVID-19 starts spreading quickly outside China",
+  "why": "As the virus spread to Italy and South Korea, investors realized it would shut down the global economy. The whole market crashed about 30% in a month, and even Apple couldn't escape.",
+  "tricky": false
+ },
+ {
+  "id": "tsla-2019",
+  "ticker": "TSLA",
+  "name": "Tesla",
+  "date": "2019-10-23",
+  "clue": "An electric car maker that usually loses money surprises analysts by reporting a profit.",
+  "headline": "Tesla surprises everyone with a profit",
+  "why": "Analysts expected another loss, but Tesla reported a profit and said its Shanghai factory was ahead of schedule. The stock jumped about 17% the next day and kept climbing.",
+  "tricky": false
+ },
+ {
+  "id": "ba-2019",
+  "ticker": "BA",
+  "name": "Boeing",
+  "date": "2019-03-08",
+  "clue": "A plane maker's newest jet crashes for the second time in five months.",
+  "headline": "A second Boeing 737 MAX crashes, in Ethiopia",
+  "why": "It was the second crash of the new 737 MAX in five months. Countries around the world grounded the plane, and Boeing lost tens of billions of dollars in market value.",
+  "tricky": false
+ },
+ {
+  "id": "pton-2021",
+  "ticker": "PTON",
+  "name": "Peloton",
+  "date": "2021-11-04",
+  "clue": "A home fitness company that boomed during lockdowns cuts its yearly sales forecast by up to $1 billion.",
+  "headline": "Peloton cuts its sales forecast as people head back to gyms",
+  "why": "Lockdown made Peloton bikes a hit. As gyms reopened, Peloton slashed its yearly sales forecast by up to $1 billion, and the stock fell about 35% in a day.",
+  "tricky": false
+ },
+ {
+  "id": "zm-2020",
+  "ticker": "ZM",
+  "name": "Zoom",
+  "date": "2020-08-31",
+  "clue": "A video calling company reports that its sales are up 355% from a year ago.",
+  "headline": "Zoom's sales jump 355% as the world works from home",
+  "why": "With offices and schools closed, everyone was on Zoom. Its quarterly sales more than quadrupled, and the stock rose about 41% in a single day.",
+  "tricky": false
+ },
+ {
+  "id": "dis-2019",
+  "ticker": "DIS",
+  "name": "Disney",
+  "date": "2019-04-11",
+  "clue": "A movie studio announces its own streaming service, priced cheaper than Netflix.",
+  "headline": "Disney reveals Disney+ at $6.99 a month",
+  "why": "Investors saw Disney+ as a real rival to Netflix, with Marvel, Star Wars and Pixar behind it. The stock jumped about 11% the next day.",
+  "tricky": false
+ },
+ {
+  "id": "msft-2023",
+  "ticker": "MSFT",
+  "name": "Microsoft",
+  "date": "2023-01-17",
+  "clue": "A huge software company is about to announce it's laying off 10,000 workers.",
+  "headline": "Microsoft cuts 10,000 jobs",
+  "why": "Layoffs sound bad, but investors liked the cost cutting, and Microsoft's big bet on OpenAI and ChatGPT soon had them excited about AI.",
+  "tricky": true
+ },
+ {
+  "id": "meta-2023",
+  "ticker": "META",
+  "name": "Meta Platforms",
+  "date": "2023-02-01",
+  "clue": "A social media company reports its yearly sales fell for the first time, and promises a 'year of efficiency.'",
+  "headline": "Meta's sales shrink, but it vows to cut costs",
+  "why": "Sales were down, but Meta promised to cut spending and buy back $40 billion of its own stock. Investors loved it, and the stock jumped about 23% the next day.",
+  "tricky": true
+ },
+ {
+  "id": "nvda-2024",
+  "ticker": "NVDA",
+  "name": "Nvidia",
+  "date": "2024-08-28",
+  "clue": "A chipmaker reports record sales that beat Wall Street's guess yet again.",
+  "headline": "Nvidia beats expectations again",
+  "why": "Expectations were so high that 'better than expected' wasn't enough. Investors wanted a bigger beat, and the stock fell about 6% the next day.",
+  "tricky": true
+ },
+ {
+  "id": "tsla-2019b",
+  "ticker": "TSLA",
+  "name": "Tesla",
+  "date": "2019-11-21",
+  "clue": "An electric car maker shows off a new pickup truck, and its 'unbreakable' window shatters on stage.",
+  "headline": "Tesla's Cybertruck window smashes during the reveal",
+  "why": "The embarrassing demo went viral and the stock dipped about 6% the next day. But hundreds of thousands of people pre-ordered the truck anyway.",
+  "tricky": true
+ },
+ {
+  "id": "tsla-2018",
+  "ticker": "TSLA",
+  "name": "Tesla",
+  "date": "2018-08-06",
+  "clue": "An electric car maker's CEO is about to tweet that he may take the company private at a big premium, with 'funding secured.'",
+  "headline": "Elon Musk tweets 'funding secured' to take Tesla private",
+  "why": "The stock jumped about 11% on the tweet. But the funding was never locked in, the plan was dropped weeks later, and regulators charged Musk with fraud.",
+  "tricky": true
+ },
+ {
+  "id": "aapl-2019",
+  "ticker": "AAPL",
+  "name": "Apple",
+  "date": "2019-01-02",
+  "clue": "A phone maker warns that holiday sales will come in below its forecast because of weak sales in China.",
+  "headline": "Apple cuts its sales forecast for the first time in years",
+  "why": "The stock fell about 10% the next day. Then investors decided they had overreacted.",
+  "tricky": true
+ },
+ {
+  "id": "zm-2021",
+  "ticker": "ZM",
+  "name": "Zoom",
+  "date": "2021-08-30",
+  "clue": "A video calling company reports sales up 54% from a year ago, but says growth is slowing as offices reopen.",
+  "headline": "Zoom's growth slows as the world goes back to the office",
+  "why": "Growth of 54% sounds amazing, but investors were used to much more. The stock fell about 17% the next day.",
+  "tricky": true
+ },
+ {
+  "id": "aapl-2018",
+  "ticker": "AAPL",
+  "name": "Apple",
+  "date": "2018-11-01",
+  "clue": "A phone maker reports record sales, then says it will stop sharing how many phones it sells.",
+  "headline": "Apple will stop reporting iPhone sales numbers",
+  "why": "Investors worried Apple was hiding slowing iPhone sales. Despite the record quarter, the stock fell about 7% the next day.",
+  "tricky": true
+ },
+ {
+  "id": "nflx-2022",
+  "ticker": "NFLX",
+  "name": "Netflix",
+  "date": "2022-04-19",
+  "clue": "A streaming service reports it lost subscribers for the first time in over 10 years.",
+  "headline": "Netflix loses 200,000 subscribers",
+  "why": "Netflix had only ever grown. Losing subscribers, and warning it would lose two million more, wiped out about 35% of its value in a day.",
+  "tricky": false
+ },
+ {
+  "id": "snap-2022",
+  "ticker": "SNAP",
+  "name": "Snap",
+  "date": "2022-05-23",
+  "clue": "A social media app's CEO warns that the economy is getting worse faster than expected.",
+  "headline": "Snapchat warns it will miss its own targets",
+  "why": "Advertisers were cutting back. Snap's stock fell about 43% in a day, and other ad-based companies fell with it.",
+  "tricky": false
+ },
+ {
+  "id": "tgt-2022",
+  "ticker": "TGT",
+  "name": "Target",
+  "date": "2022-05-17",
+  "clue": "A big store chain is about to report that rising costs crushed its profits.",
+  "headline": "Target's profits get crushed by rising costs",
+  "why": "Fuel and shipping costs jumped, and people bought fewer TVs and more groceries. The stock fell about 25% in a day, its worst day since 1987.",
+  "tricky": false
+ },
+ {
+  "id": "amzn-2022",
+  "ticker": "AMZN",
+  "name": "Amazon",
+  "date": "2022-04-28",
+  "clue": "An online shopping giant reports its first quarterly loss in seven years.",
+  "headline": "Amazon posts its first loss since 2015",
+  "why": "Online shopping slowed after the lockdown boom, and a big investment in an electric truck maker lost value. The stock fell about 14% the next day.",
+  "tricky": false
+ },
+ {
+  "id": "intc-2024",
+  "ticker": "INTC",
+  "name": "Intel",
+  "date": "2024-08-01",
+  "clue": "A chipmaker that's been losing ground to rivals cuts 15% of its staff and stops paying its dividend.",
+  "headline": "Intel cuts 15,000 jobs and suspends its dividend",
+  "why": "Intel had fallen behind Nvidia and AMD. The stock fell about 26% in a day, its worst drop in 50 years.",
+  "tricky": false
+ },
+ {
+  "id": "crwd-2024",
+  "ticker": "CRWD",
+  "name": "CrowdStrike",
+  "date": "2024-07-18",
+  "clue": "A cybersecurity company is about to push a faulty update that crashes millions of Windows computers worldwide.",
+  "headline": "A CrowdStrike update causes a global IT outage",
+  "why": "Airlines, banks and hospitals went down. Investors worried about lawsuits and lost customers, and the stock kept sliding for weeks.",
+  "tricky": false
+ },
+ {
+  "id": "nke-2024",
+  "ticker": "NKE",
+  "name": "Nike",
+  "date": "2024-06-27",
+  "clue": "A sneaker giant cuts its sales forecast as shoppers lose interest in its classic shoes.",
+  "headline": "Nike warns sales will shrink",
+  "why": "Newer brands like On and Hoka were stealing customers. The stock fell about 20% in a day.",
+  "tricky": false
+ },
+ {
+  "id": "bp-2010",
+  "ticker": "BP",
+  "name": "BP",
+  "date": "2010-04-20",
+  "clue": "An oil company's drilling rig explodes in the Gulf of Mexico.",
+  "headline": "Deepwater Horizon explodes, starting the biggest oil spill in US history",
+  "why": "Oil leaked for 87 days. Cleanup costs and fines ran into tens of billions of dollars, and the stock lost about half its value within two months.",
+  "tricky": false
+ },
+ {
+  "id": "vw-2015",
+  "ticker": "VWAGY",
+  "name": "Volkswagen",
+  "date": "2015-09-18",
+  "clue": "US regulators accuse a car maker of cheating on diesel emissions tests.",
+  "headline": "Volkswagen caught cheating on emissions tests",
+  "why": "VW had put software in about 11 million cars to fake clean results. The stock crashed and the scandal cost the company over $30 billion.",
+  "tricky": false
+ },
+ {
+  "id": "googl-2023",
+  "ticker": "GOOG",
+  "name": "Alphabet (Google)",
+  "date": "2023-02-07",
+  "clue": "A search giant's new AI chatbot gives a wrong answer in its own launch ad.",
+  "headline": "Google's Bard chatbot makes a mistake in its first demo",
+  "why": "With ChatGPT taking off, investors feared Google was behind in AI. The error wiped about $100 billion off its value in a day.",
+  "tricky": false
+ },
+ {
+  "id": "mrna-2020",
+  "ticker": "MRNA",
+  "name": "Moderna",
+  "date": "2020-11-13",
+  "clue": "A biotech company is about to announce its COVID vaccine is about 95% effective.",
+  "headline": "Moderna's vaccine works in 94.5% of cases",
+  "why": "It was one of the first vaccines to work, using new mRNA technology. Investors piled in over the following weeks.",
+  "tricky": false
+ },
+ {
+  "id": "pfe-2020",
+  "ticker": "PFE",
+  "name": "Pfizer",
+  "date": "2020-11-06",
+  "clue": "A drug company is about to announce its COVID vaccine is more than 90% effective.",
+  "headline": "Pfizer announces the first working COVID vaccine",
+  "why": "It was the news the world had waited for. Pfizer jumped about 8% and the whole market rallied.",
+  "tricky": false
+ },
+ {
+  "id": "amc-2021",
+  "ticker": "AMC",
+  "name": "AMC Entertainment",
+  "date": "2021-05-21",
+  "clue": "Online traders start piling into a movie theater chain that nearly went bankrupt during lockdown.",
+  "headline": "Meme stock traders turn to AMC",
+  "why": "Like GameStop before it, AMC got swept up by Reddit traders. The stock rose more than 4x in under two weeks.",
+  "tricky": false
+ },
+ {
+  "id": "pltr-2023",
+  "ticker": "PLTR",
+  "name": "Palantir",
+  "date": "2023-05-08",
+  "clue": "A data software company reports a profit and says demand for its AI tools is 'unprecedented.'",
+  "headline": "Palantir rides the AI wave",
+  "why": "Investors were hungry for anything AI. The stock jumped about 23% the next day and doubled within a month.",
+  "tricky": false
+ },
+ {
+  "id": "ba-2024",
+  "ticker": "BA",
+  "name": "Boeing",
+  "date": "2024-01-05",
+  "clue": "A panel blows off a passenger jet in mid-air, leaving a hole in the side of the plane.",
+  "headline": "A door plug blows out on an Alaska Airlines 737 MAX",
+  "why": "No one died, but it brought back questions about Boeing's safety and quality. Regulators grounded the planes and limited Boeing's production.",
+  "tricky": false
+ },
+ {
+  "id": "gme-2024",
+  "ticker": "GME",
+  "name": "GameStop",
+  "date": "2024-05-10",
+  "clue": "The trader who led the 2021 meme-stock frenzy is about to post online for the first time in three years.",
+  "headline": "Roaring Kitty returns",
+  "why": "Keith Gill's first post since 2021 sent traders rushing back into GameStop. The stock jumped about 74% in one day.",
+  "tricky": false
+ },
+ {
+  "id": "kodk-2020",
+  "ticker": "KODK",
+  "name": "Kodak",
+  "date": "2020-07-27",
+  "clue": "An old camera company is about to get a $765 million government loan to make drug ingredients.",
+  "headline": "Kodak gets a government loan to make medicine",
+  "why": "The stock rose more than 10x in two days. Then questions about the deal came up and the loan was put on hold.",
+  "tricky": false
+ },
+ {
+  "id": "z-2021",
+  "ticker": "Z",
+  "name": "Zillow",
+  "date": "2021-11-02",
+  "clue": "A home listings website says it's quitting its house-flipping business and cutting a quarter of its staff.",
+  "headline": "Zillow's home-flipping business fails",
+  "why": "Zillow's computer models overpaid for thousands of houses. It had to sell them at a loss, and the stock fell about 23% the next day.",
+  "tricky": false
+ },
+ {
+  "id": "tsla-2020",
+  "ticker": "TSLA",
+  "name": "Tesla",
+  "date": "2020-11-16",
+  "clue": "An electric car maker is about to be added to the S&P 500, the index most big funds must own.",
+  "headline": "Tesla joins the S&P 500",
+  "why": "Funds that track the index had to buy billions of dollars of Tesla stock. It rose about 8% the next day and more than 50% within a month.",
+  "tricky": false
+ },
+ {
+  "id": "aapl-2007",
+  "ticker": "AAPL",
+  "name": "Apple",
+  "date": "2007-01-08",
+  "clue": "A computer company is about to unveil its first phone.",
+  "headline": "Steve Jobs unveils the iPhone",
+  "why": "Jobs called it 'an iPod, a phone and an internet communicator.' The stock rose about 8% that day, but the iPhone wouldn't go on sale for six months, and the excitement faded.",
+  "tricky": false
+ }
+]
